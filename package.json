@@ -1,0 +1,20 @@
+{
+  "name": "lab",
+  "version": "1.0.0",
+  "description": "Atelier pour apprendre a construire une application complete entre navigateur et serveur.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AnthonyTurpinDev/Lab.js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AnthonyTurpinDev/Lab.js/issues"
+  },
+  "homepage": "https://github.com/AnthonyTurpinDev/Lab.js#readme"
+}
