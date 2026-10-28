@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/AnthonyTurpinDev/Lab.js/issues"
   },
-  "homepage": "https://github.com/AnthonyTurpinDev/Lab.js#readme"
+  "homepage": "https://github.com/AnthonyTurpinDev/Lab.js#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
 }
