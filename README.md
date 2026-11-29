@@ -1,23 +1,23 @@
-# Lab.JS
+# lab-js
 
-Atelier pour apprendre a construire une application complete entre navigateur et serveur.
+Atelier d'entraînement en **JavaScript** et **TypeScript** consacré à la pratique des fondations du langage, des structures de données et du typage avancé.
 
-La progression suit : fondations JavaScript, asynchrone, navigateur et HTTP, architecture frontend, TypeScript, Node, backend, puis framework frontend et full stack.
+## Contenu du dépôt
 
-## Suivi
+* **`js-7-jours/`** : série d'exercices progressifs en JavaScript sur 7 jours.
+* **`ts-generics/`** et **`generics/`** : mise en pratique des types génériques en TypeScript.
+* **`liste-chainee/`** : implémentation et manipulation d'une liste chaînée.
+* **`fiches/`** et **`journal/`** : fiches de synthèse, notes de révision et bilan d'apprentissage.
+* **`PROGRESSION.md`**, **`ROADMAP.md`** et **`JOURNAL.md`** : suivi des compétences et de l'avancement.
 
-- [PROGRESSION.md](PROGRESSION.md) : checklist des competences.
-- `journal/` : erreurs, concepts a revoir et bilan hebdomadaire.
-- `projets/` : productions durables, separees des exercices.
+## Principes d'organisation
 
-## Regles
+* Un dossier correspond à un thème ou une compétence précise.
+* Commits réguliers et atomiques par exercice ou étape franchie.
+* Aucun fichier sensible ou secret versionné.
 
-- Un dossier = une raison d'exister claire.
-- Les exercices sont courts et nommes par competence.
-- Un commit correspond a une competence ou une etape logique.
-- Aucun secret ne doit etre commite.
-- A partir du backend, chaque logique critique a un test minimal.
+## Installation et exécution
 
-## Demarrage
-
-Commencer par [00-fondations/README.md](00-fondations/README.md), puis realiser les deux exercices de [00-fondations/02-scope-et-closures/](00-fondations/02-scope-et-closures/).
+```bash
+# Installer les dépendances du projet
+npm install
