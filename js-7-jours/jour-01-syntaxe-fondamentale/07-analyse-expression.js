@@ -11,3 +11,15 @@
 // 2. Valeur finale de `b` :
 // 3. Valeur de `result` :
 // 4. Explication étape par étape :
+
+
+let a = 10;
+let b = 3;
+a = a + b;
+b = a - b;
+a = a * 2;
+const result = a > b && b !== 10;
+
+console.log(a)
+console.log(b)
+console.log(result)
